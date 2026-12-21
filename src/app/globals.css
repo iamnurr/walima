@@ -40,6 +40,8 @@ html {
   scroll-behavior: smooth;
   background-color: var(--ivory);
   color: var(--ink);
+  overflow-x: hidden;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -48,6 +50,7 @@ body {
   font-family: var(--font-sans);
   overflow-x: hidden;
   text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
 }
 
 /* Subtle cotton-paper grain overlay for letterpress authenticity */

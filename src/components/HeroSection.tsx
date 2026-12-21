@@ -14,7 +14,6 @@ import {
 
 const NAV_LINKS = [
   { href: "#events", label: "Events" },
-  { href: "#gallery", label: "Gallery" },
   { href: "#venue", label: "Venue" },
 ];
 
@@ -87,9 +86,9 @@ export function HeroSection({ revealed }: HeroSectionProps) {
             onClick={() => setMenuOpen((o) => !o)}
             aria-label={menuOpen ? "Close menu" : "Open menu"}
             aria-expanded={menuOpen}
-            className="flex h-9 w-9 cursor-pointer items-center justify-center rounded-full border border-champagne/40 bg-ivory/80 text-burgundy backdrop-blur-sm md:hidden"
+            className="flex h-11 w-11 cursor-pointer items-center justify-center touch-manipulation rounded-full border border-champagne/40 bg-ivory/85 text-burgundy backdrop-blur-sm md:hidden"
           >
-            {menuOpen ? <X className="h-4 w-4" /> : <Menu className="h-4 w-4" />}
+            {menuOpen ? <X className="h-4.5 w-4.5" /> : <Menu className="h-4.5 w-4.5" />}
           </button>
         </div>
 
@@ -104,13 +103,13 @@ export function HeroSection({ revealed }: HeroSectionProps) {
               transition={{ duration: 0.3, ease: revealEase }}
               className="overflow-hidden border-t border-champagne/25 bg-ivory/96 backdrop-blur-md md:hidden"
             >
-              <div className="flex flex-col items-center gap-4 px-6 py-6">
+              <div className="flex flex-col items-center gap-2 px-6 py-4">
                 {NAV_LINKS.map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
                     onClick={() => setMenuOpen(false)}
-                    className="text-xs font-medium uppercase tracking-[0.28em] text-ink transition hover:text-burgundy"
+                    className="flex min-h-[44px] w-full max-w-xs items-center justify-center touch-manipulation rounded-full text-xs font-medium uppercase tracking-[0.26em] text-ink transition hover:bg-burgundy/5 hover:text-burgundy"
                   >
                     {link.label}
                   </a>
@@ -124,7 +123,7 @@ export function HeroSection({ revealed }: HeroSectionProps) {
       {/* Full-Screen Editorial Hero */}
       <section
         id="top"
-        className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden bg-gradient-to-b from-[#faf6f0] via-[#f6efe6] to-[#efe4d6] pb-16 pt-24 sm:pb-20 sm:pt-28"
+        className="relative flex min-h-[100dvh] flex-col justify-center overflow-hidden bg-gradient-to-b from-[#faf6f0] via-[#f6efe6] to-[#efe4d6] pb-12 pt-20 sm:pb-20 sm:pt-28"
       >
         {/* Warm radial glow */}
         <div
@@ -167,14 +166,14 @@ export function HeroSection({ revealed }: HeroSectionProps) {
           </div>
         )}
 
-        <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-10 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14">
+        <div className="relative z-10 mx-auto grid w-full max-w-6xl grid-cols-1 items-center gap-8 px-5 sm:gap-10 sm:px-8 lg:grid-cols-12 lg:gap-14">
           {/* Editorial Typography Column */}
           <div className="order-2 flex flex-col items-center text-center lg:order-1 lg:col-span-6 lg:items-start lg:text-left">
             <motion.p
               initial={false}
               animate={revealed ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
               transition={{ duration: 0.7, delay: revealed ? 0.16 : 0, ease: revealEase }}
-              className="text-[10.5px] font-medium uppercase tracking-[0.34em] text-champagne-dark sm:text-[11.5px]"
+              className="text-[10px] font-medium uppercase tracking-[0.26em] text-champagne-dark sm:text-[11.5px] sm:tracking-[0.34em]"
             >
               Together With Our Families
             </motion.p>
@@ -183,9 +182,9 @@ export function HeroSection({ revealed }: HeroSectionProps) {
               initial={false}
               animate={revealed ? { opacity: 1, y: 0 } : { opacity: 0, y: 24 }}
               transition={{ duration: 0.85, delay: revealed ? 0.28 : 0, ease: revealEase }}
-              className="mt-5"
+              className="mt-3.5 sm:mt-5"
             >
-              <h1 className="font-serif text-[3.3rem] font-light leading-[1.02] tracking-[0.02em] text-burgundy sm:text-7xl lg:text-[5rem]">
+              <h1 className="font-serif text-[2.7rem] font-light leading-[1.04] tracking-[0.02em] text-burgundy sm:text-7xl lg:text-[5rem]">
                 {weddingConfig.couple.groomFirstName}{" "}
                 <span className="font-script text-[0.72em] font-normal text-champagne-dark">
                   &amp;
@@ -199,7 +198,7 @@ export function HeroSection({ revealed }: HeroSectionProps) {
               initial={false}
               animate={revealed ? { opacity: 1, y: 0 } : { opacity: 0, y: 18 }}
               transition={{ duration: 0.75, delay: revealed ? 0.44 : 0, ease: revealEase }}
-              className="mt-6 border-y border-champagne/40 py-3.5 text-xs font-medium uppercase tracking-[0.28em] text-ink-muted sm:text-[13px]"
+              className="mt-4 border-y border-champagne/40 px-2 py-3 text-[11px] font-medium uppercase tracking-[0.18em] text-ink-muted sm:mt-6 sm:px-0 sm:py-3.5 sm:text-[13px] sm:tracking-[0.28em]"
             >
               {weddingConfig.date.display} · {weddingConfig.hero.locationLabel}
             </motion.p>
@@ -208,11 +207,11 @@ export function HeroSection({ revealed }: HeroSectionProps) {
               initial={false}
               animate={revealed ? { opacity: 1, y: 0 } : { opacity: 0, y: 16 }}
               transition={{ duration: 0.7, delay: revealed ? 0.58 : 0, ease: revealEase }}
-              className="mt-8"
+              className="mt-6 sm:mt-8"
             >
               <a
                 href="#events"
-                className="inline-flex rounded-full bg-burgundy px-7 py-3 text-[11px] font-medium uppercase tracking-[0.24em] text-ivory shadow-[0_12px_28px_-10px_rgba(91,30,43,0.45)] transition hover:bg-burgundy-soft"
+                className="inline-flex min-h-[46px] items-center touch-manipulation rounded-full bg-burgundy px-8 py-3 text-[11px] font-medium uppercase tracking-[0.24em] text-ivory shadow-[0_12px_28px_-10px_rgba(91,30,43,0.45)] transition hover:bg-burgundy-soft active:scale-[0.98]"
               >
                 View Events
               </a>
@@ -230,7 +229,7 @@ export function HeroSection({ revealed }: HeroSectionProps) {
             transition={{ duration: 1.0, delay: revealed ? 0.22 : 0, ease: revealEase }}
             className="order-1 flex flex-col items-center lg:order-2 lg:col-span-6"
           >
-            <div className="relative w-full max-w-[330px] sm:max-w-[400px] lg:max-w-[440px]">
+            <div className="relative w-full max-w-[270px] sm:max-w-[400px] lg:max-w-[440px]">
               {/* Mughal crown accent resting above arch */}
               <ArchCrown className="mx-auto mb-2 h-7 w-32 opacity-90" />
 
@@ -242,23 +241,38 @@ export function HeroSection({ revealed }: HeroSectionProps) {
 
               {/* Primary Portrait Arch */}
               <div className="arch-frame relative aspect-[3/4] w-full overflow-hidden border border-ivory bg-parchment shadow-[0_32px_70px_-24px_rgba(61,18,28,0.42)]">
-                <Image
-                  src={weddingConfig.hero.image}
-                  alt={weddingConfig.hero.imageAlt}
-                  fill
-                  priority
-                  sizes="(max-width: 640px) 88vw, (max-width: 1024px) 55vw, 440px"
-                  quality={90}
-                  className="object-cover object-center transition-transform duration-[1800ms] ease-out hover:scale-[1.03]"
-                />
+                <motion.div
+                  aria-hidden="false"
+                  animate={
+                    prefersReducedMotion
+                      ? undefined
+                      : { scale: [1, 1.035, 1], y: [0, -4, 0] }
+                  }
+                  transition={{
+                    duration: 14,
+                    repeat: Infinity,
+                    ease: "easeInOut",
+                  }}
+                  className="relative h-full w-full"
+                >
+                  <Image
+                    src={weddingConfig.hero.image}
+                    alt={weddingConfig.hero.imageAlt}
+                    fill
+                    priority
+                    sizes="(max-width: 640px) 88vw, (max-width: 1024px) 55vw, 440px"
+                    quality={90}
+                    className="object-cover object-top transition-transform duration-[1800ms] ease-out hover:scale-[1.03]"
+                  />
+                </motion.div>
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute inset-0 bg-gradient-to-t from-burgundy-deep/28 via-transparent to-transparent"
                 />
               </div>
 
-              {/* Quiet floating monogram tag at lower-left */}
-              <div className="absolute -bottom-4 -left-3 rounded-full border border-champagne/60 bg-ivory/94 px-4 py-2 shadow-[0_12px_28px_-12px_rgba(61,18,28,0.3)] backdrop-blur-sm sm:-left-6 sm:px-5 sm:py-2.5">
+              {/* Quiet floating monogram tag centered on mobile, offset left on desktop */}
+              <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full border border-champagne/60 bg-ivory/95 px-4 py-1.5 shadow-[0_12px_28px_-12px_rgba(61,18,28,0.3)] backdrop-blur-sm sm:-left-6 sm:translate-x-0 sm:px-5 sm:py-2.5">
                 <p className="font-serif text-xs uppercase tracking-[0.22em] text-burgundy sm:text-sm">
                   {weddingConfig.date.shortDisplay}
                 </p>
@@ -288,7 +302,7 @@ export function HeroSection({ revealed }: HeroSectionProps) {
         </motion.a>
 
         {/* Bottom hairline divider */}
-        <div className="mx-auto mt-14 w-full max-w-xs px-5 sm:hidden">
+        <div className="mx-auto mt-10 w-full max-w-xs px-5 sm:hidden">
           <LotusDivider />
         </div>
       </section>

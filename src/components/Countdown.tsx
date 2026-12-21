@@ -104,7 +104,7 @@ export function Countdown() {
                     aria-hidden="true"
                     className="arch-frame pointer-events-none absolute inset-1.5 border border-champagne/22"
                   />
-                  <div className="relative h-14 overflow-hidden sm:h-16">
+                  <div className="relative h-[3.8rem] overflow-hidden sm:h-[4.2rem]">
                     <AnimatePresence mode="popLayout" initial={false}>
                       <motion.span
                         key={unit.value}
@@ -120,14 +120,14 @@ export function Countdown() {
                             : { y: -20, opacity: 0 }
                         }
                         transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-                        className="block font-serif text-5xl font-light tabular-nums leading-[1.15] text-burgundy sm:text-[3.6rem]"
+                        className="block font-serif text-[2.75rem] font-light tabular-nums leading-[1.2] text-burgundy sm:text-[3.6rem]"
                       >
                         {unit.value}
                       </motion.span>
                     </AnimatePresence>
                   </div>
                   <span className="mt-1 h-px w-8 bg-champagne/50" />
-                  <span className="mt-2 text-[9.5px] font-medium uppercase tracking-[0.3em] text-champagne-dark sm:text-[10px]">
+                  <span className="mt-2 text-[9.5px] font-medium uppercase tracking-[0.22em] text-champagne-dark sm:text-[10px] sm:tracking-[0.3em]">
                     {unit.label}
                   </span>
                 </div>

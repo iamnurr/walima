@@ -7,7 +7,6 @@ import { HeroSection } from "./HeroSection";
 import { StorySection } from "./StorySection";
 import { Countdown } from "./Countdown";
 import { EventsSection } from "./EventsSection";
-import { GallerySection } from "./GallerySection";
 import { LocationSection } from "./LocationSection";
 import { MusicPlayer } from "./MusicPlayer";
 import { Footer } from "./Footer";
@@ -24,12 +23,6 @@ export function WeddingInvitation() {
   const handleCompleteEnvelope = () => {
     setShowEnvelope(false);
     setHeroRevealed(true);
-  };
-
-  const handleReplayEnvelope = () => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-    setHeroRevealed(false);
-    setShowEnvelope(true);
   };
 
   return (
@@ -49,11 +42,10 @@ export function WeddingInvitation() {
           <StorySection />
           <Countdown />
           <EventsSection />
-          <GallerySection />
           <LocationSection />
         </main>
 
-        <Footer onReplayEnvelope={handleReplayEnvelope} />
+        <Footer />
 
         {/* Optional Music Toggle — never autoplays before user clicks play */}
         <MusicPlayer visible={!showEnvelope} />

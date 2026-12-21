@@ -102,7 +102,7 @@ export function EnvelopeOpening({
         scale: phase === "exiting" && !prefersReducedMotion ? 1.04 : 1,
       }}
       transition={{ duration: prefersReducedMotion ? 0.35 : 0.55, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed inset-0 z-[90] flex flex-col items-center justify-center overflow-hidden bg-gradient-to-b from-[#f8f1e8] via-[#f5ebe1] to-[#ecdfd3] px-5 py-8"
+      className="fixed inset-0 z-[90] flex min-h-[100dvh] flex-col items-center justify-center overflow-hidden overscroll-none bg-gradient-to-b from-[#f8f1e8] via-[#f5ebe1] to-[#ecdfd3] px-5 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-[max(3.5rem,env(safe-area-inset-top))] sm:py-8"
     >
       {/* Ambient soft radial warmth */}
       <div
@@ -140,7 +140,7 @@ export function EnvelopeOpening({
       <button
         type="button"
         onClick={handleSkip}
-        className="absolute right-5 top-5 z-20 cursor-pointer rounded-full border border-champagne/40 bg-ivory/75 px-3.5 py-1.5 text-[10px] font-medium uppercase tracking-[0.22em] text-ink-muted backdrop-blur-sm transition hover:border-burgundy/40 hover:text-burgundy sm:right-8 sm:top-8"
+        className="absolute right-4 top-[max(1rem,env(safe-area-inset-top))] z-20 inline-flex min-h-[38px] cursor-pointer items-center touch-manipulation rounded-full border border-champagne/40 bg-ivory/85 px-4 py-2 text-[10.5px] font-medium uppercase tracking-[0.2em] text-ink-muted backdrop-blur-sm transition hover:border-burgundy/40 hover:text-burgundy sm:right-8 sm:top-8"
       >
         {weddingConfig.envelope.skipLabel}
       </button>
@@ -152,12 +152,12 @@ export function EnvelopeOpening({
           y: isOpening ? -16 : 0,
         }}
         transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 mb-8 text-center sm:mb-10"
+        className="relative z-10 mb-6 px-2 text-center sm:mb-10"
       >
-        <h1 className="font-serif text-[2rem] font-normal leading-tight tracking-[0.02em] text-burgundy sm:text-5xl">
+        <h1 className="font-serif text-[1.9rem] font-normal leading-tight tracking-[0.02em] text-burgundy sm:text-5xl">
           {weddingConfig.envelope.heading}
         </h1>
-        <LotusDivider className="mt-3" />
+        <LotusDivider className="mt-2.5 sm:mt-3" />
       </motion.div>
 
       {/* Interactive 3D Envelope Stage */}
@@ -457,12 +457,12 @@ export function EnvelopeOpening({
           y: isOpening ? 16 : 0,
         }}
         transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 mt-10 flex flex-col items-center text-center sm:mt-12"
+        className="relative z-10 mt-8 flex flex-col items-center text-center sm:mt-12"
       >
         <button
           type="button"
           onClick={handleOpen}
-          className="group inline-flex cursor-pointer items-center gap-2.5 rounded-full border border-champagne/60 bg-burgundy px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.26em] text-ivory shadow-[0_14px_30px_-10px_rgba(91,30,43,0.48)] transition-all duration-300 hover:bg-burgundy-soft hover:shadow-[0_18px_36px_-10px_rgba(91,30,43,0.6)] active:scale-[0.98]"
+          className="group inline-flex min-h-[48px] cursor-pointer items-center gap-2.5 touch-manipulation rounded-full border border-champagne/60 bg-burgundy px-7 py-3.5 text-[11px] font-medium uppercase tracking-[0.24em] text-ivory shadow-[0_14px_30px_-10px_rgba(91,30,43,0.48)] transition-all duration-300 hover:bg-burgundy-soft hover:shadow-[0_18px_36px_-10px_rgba(91,30,43,0.6)] active:scale-[0.98]"
         >
           <MailOpen className="h-3.5 w-3.5 text-champagne-light transition-transform duration-300 group-hover:scale-110" />
           <span>{weddingConfig.envelope.buttonLabel}</span>

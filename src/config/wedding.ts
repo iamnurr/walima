@@ -174,7 +174,7 @@ export const weddingConfig: WeddingConfig = {
     hashtag: "#NurrAndShathi2026",
   },
   date: {
-    iso: "2026-12-27T13:00:00+06:00",
+    iso: "2026-12-27T14:00:00+06:00",
     display: "December 27, 2026",
     shortDisplay: "27 · 12 · 2026",
     dayOfWeek: "Sunday",
@@ -185,9 +185,9 @@ export const weddingConfig: WeddingConfig = {
     invitationLine:
       "Together with our families, we invite you to celebrate our wedding.",
     locationLabel: "Khulna, Bangladesh",
-    image: "/images/hero-couple.jpg",
+    image: "/images/hero-couple-illustrated.jpg",
     imageAlt:
-      "Nurr and Shathi standing together inside a sunlit heritage palace courtyard in ivory and champagne-gold attire",
+      "Animated illustration of Nurr and Shathi, a bride in an ivory-and-gold embroidered lehenga holding pink and red roses and a bearded groom in an ivory sherwani with a burgundy pocket square inside a sunlit arched courtyard",
   },
   quote: {
     text: "And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts.",
@@ -207,9 +207,9 @@ export const weddingConfig: WeddingConfig = {
         location: "Dhanmondi, Dhaka",
         description:
           "What was meant to be a polite thirty-minute introduction over cardamom tea lingered until the evening lanterns flickered on. Somewhere between shared laughter and stories of home, something effortless began.",
-        image: "/images/story-1.jpg",
+        image: "/images/gallery-3.jpg",
         imageAlt:
-          "Nurr and Shathi smiling over afternoon tea at a sunlit garden terrace cafe",
+          "Animated illustration of Nurr and Shathi smiling over afternoon cardamom tea in a sunlit courtyard",
       },
       {
         id: "growing-together",
@@ -219,9 +219,9 @@ export const weddingConfig: WeddingConfig = {
         location: "Gulshan Lake Courtyard",
         description:
           "Through quiet weekend walks, family dinners, and miles traveled in between, we discovered a rhythm built on kindness, patience, and gentle humor — learning that home is never a place, always a person.",
-        image: "/images/story-2.jpg",
+        image: "/images/gallery-2.jpg",
         imageAlt:
-          "Nurr and Shathi walking hand in hand beneath flowering blush roses and carved ivory arches at golden hour",
+          "Animated illustration of Nurr and Shathi walking arm in arm beneath sunlit carved arches",
       },
       {
         id: "the-promise",
@@ -233,7 +233,7 @@ export const weddingConfig: WeddingConfig = {
           "Surrounded by the warmth of both families, rose petals, and prayers for the years ahead, our parents exchanged blessings and we said yes to walking the rest of this journey together.",
         image: "/images/story-3.jpg",
         imageAlt:
-          "Close-up of the couple's clasped hands with intricate bridal henna, a solitaire ring, and blush rose petals",
+          "Animated illustration of Nurr and Shathi gently clasping hands with bridal henna, a solitaire ring, and blush rose petals",
       },
     ],
   },
@@ -247,41 +247,41 @@ export const weddingConfig: WeddingConfig = {
     eyebrow: "Wedding Celebrations",
     heading: "Wedding Events",
     subheading:
-      "Join us for an evening of warmth, prayer, and celebration.",
+      "Join us for days of warmth, prayer, and celebration.",
     items: [
       {
         id: "nikah",
         title: "Nikah",
         subtitle: "The Wedding Ceremony",
-        date: "December 26, 2026",
-        dayOfWeek: "Saturday",
-        time: "6:30 PM – 10:30 PM",
+        date: "December 25, 2026",
+        dayOfWeek: "Friday",
+        time: "1:30 PM – 4:00 PM",
         venue: "Home",
         address: "Home",
         dressCode: "Royal Ivory, Champagne & Deep Burgundy",
         description:
-          "The sacred union where our vows and prayers are shared beneath crystal chandeliers, cascading ivory roses, and the heartfelt blessings of our loved ones.",
-        image: "/images/event-nikah.jpg",
+          "The sacred union where our vows and prayers are shared during Friday lunch hour, surrounded by ivory roses and the heartfelt blessings of our loved ones.",
+        image: "/images/event-nikah.jpeg",
         imageAlt:
-          "Opulent Nikah pavilion framed by cascading ivory and deep burgundy roses beneath a sparkling crystal chandelier",
+          "Animated illustration of the Bangladeshi Muslim bride and bearded groom at their daytime home Nikah beneath a floral arch of ivory and burgundy roses",
         mapUrl: "",
         accent: "nikah",
       },
       {
         id: "walima",
         title: "Walima",
-        subtitle: "Candlelit Reception Dinner",
+        subtitle: "Afternoon Reception Banquet",
         date: "December 27, 2026",
         dayOfWeek: "Sunday",
-        time: "1:00 PM – 4:00 PM",
+        time: "From 2:00 PM",
         venue: "Khulna Grand Darbar",
         address: "Afraz Tower, 962 Upper Jessore Road, Khulna 9100",
-        dressCode: "Black Tie & Formal Heritage Attire",
+        dressCode: "Formal Heritage & Festive Attire",
         description:
-          "An opulent candlelit banquet hosted by the groom's family to toast the newlyweds over curated seasonal delicacies and classical string harmonies.",
-        image: "/images/event-walima.jpg",
+          "A joyful afternoon reception hosted by the groom's family to celebrate the newlyweds over curated delicacies, prayers, and warm hospitality.",
+        image: "/images/event-walima.jpeg",
         imageAlt:
-          "Candlelit Walima reception hall with long ivory tables, tall brass candlesticks, crystal glassware, and blush and burgundy roses",
+          "Animated illustration of the Bangladeshi Muslim bride and bearded groom celebrating their afternoon Walima reception inside an airy ivory and gold arched hall",
         mapUrl:
           "https://www.google.com/maps/search/?api=1&query=Khulna+Grand+Darbar,+Afraz+Tower,+962+Upper+Jessore+Road,+Khulna+9100,+Bangladesh",
         accent: "walima",
@@ -291,47 +291,47 @@ export const weddingConfig: WeddingConfig = {
   gallery: {
     eyebrow: "Editorial Portraits",
     heading: "Moments in Soft Light",
-    subheading: "A quiet glimpse into the love, craft, and anticipation leading to our day.",
+    subheading: "A quiet glimpse into the love, grace, and anticipation leading to our day.",
     photos: [
       {
         id: "g-1",
         src: "/images/gallery-1.jpg",
-        alt: "Portrait of the bride beside an arched window wearing heirloom pearl and gold jewelry",
+        alt: "Animated illustration of the Bangladeshi Muslim bride and bearded groom beside a sunlit carved jaali window with heirloom gold jewelry",
         caption: "Grace & Heirloom Light",
         aspect: "portrait",
       },
       {
         id: "g-2",
         src: "/images/gallery-3.jpg",
-        alt: "Handcrafted cotton paper wedding stationery with burgundy wax seal, silk ribbon, and jasmine",
-        caption: "Letterpress & Wax Seal",
+        alt: "Animated illustration of the bearded groom and bride sharing warm cardamom tea in a floral courtyard",
+        caption: "Afternoon Tea Together",
         aspect: "landscape",
       },
       {
         id: "g-3",
         src: "/images/gallery-2.jpg",
-        alt: "Portrait of the groom in a tailored ivory sherwani by carved limestone columns at dusk",
-        caption: "Twilight at the Arches",
+        alt: "Animated illustration of Nurr and Shathi walking arm in arm beneath sunlit carved limestone arches",
+        caption: "Walk Through the Arches",
         aspect: "portrait",
       },
       {
         id: "g-4",
         src: "/images/gallery-4.jpg",
-        alt: "Nurr and Shathi silhouetted under a glowing canopy of fairy lights and floral chandeliers",
+        alt: "Animated illustration of the Bangladeshi Muslim bride and bearded groom beneath a glowing canopy of fairy lights and floral chandeliers at dusk",
         caption: "Beneath the Evening Glow",
         aspect: "landscape",
       },
       {
         id: "g-5",
         src: "/images/story-3.jpg",
-        alt: "Close-up of the couple's clasped hands with delicate bridal henna, a diamond solitaire ring, and blush rose petals",
+        alt: "Animated illustration of Nurr and Shathi smiling as they clasp henna-adorned hands showing a solitaire ring beneath blush rose petals",
         caption: "A Promise Held Close",
         aspect: "landscape",
       },
       {
         id: "g-6",
-        src: "/images/hero-couple.jpg",
-        alt: "Nurr and Shathi together in a golden-hour arched palace courtyard",
+        src: "/images/hero-couple-illustrated.jpg",
+        alt: "Animated illustration of Nurr and Shathi in ivory and gold wedding attire inside a sunlit arched courtyard",
         caption: "Two Souls, One Courtyard",
         aspect: "portrait",
       },
@@ -341,13 +341,13 @@ export const weddingConfig: WeddingConfig = {
     eyebrow: "The Wedding Venue",
     heading: "Khulna Grand Darbar",
     name: "Khulna Grand Darbar",
-    tagline: "Where timeless arches meet candlelit gardens",
+    tagline: "Where timeless arches meet joyful celebration",
     address: "Afraz Tower, 962 Upper Jessore Road",
     city: "Khulna 9100, Bangladesh",
     parkingNote: "Near New Market, beside Khulna Metropolitan Filling Station.",
-    image: "/images/venue.jpg",
+    image: "/images/event-walima.jpeg",
     imageAlt:
-      "Illuminated heritage palace estate and reflective garden pool at twilight",
+      "Animated illustration of Nurr and Shathi inside the sunlit arched hall of Khulna Grand Darbar",
     mapUrl:
       "https://www.google.com/maps/search/?api=1&query=Khulna+Grand+Darbar,+Afraz+Tower,+962+Upper+Jessore+Road,+Khulna+9100,+Bangladesh",
     embedUrl:
@@ -359,7 +359,7 @@ export const weddingConfig: WeddingConfig = {
     heading: "Honor Us With Your Presence",
     subheading:
       "Your presence and prayers are the finest gifts we could ask for. Please let us know if you will be joining us.",
-    deadline: "November 25, 2027",
+    deadline: "November 25, 2026",
     maxGuests: 6,
     successTitle: "Your Reply Has Been Received",
     successMessage:
@@ -383,6 +383,6 @@ export const weddingConfig: WeddingConfig = {
     title: "Nurr & Shathi — Wedding Invitation | December 27, 2026",
     description:
       "Together with our families, we joyfully invite you to celebrate the Walima of Nurr & Shathi in Khulna, Bangladesh.",
-    ogImage: "/images/hero-couple.jpg",
+    ogImage: "/images/hero-couple-illustrated.jpg",
   },
 };

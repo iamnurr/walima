@@ -99,7 +99,7 @@ export function MusicPlayer({ visible }: MusicPlayerProps) {
       initial={{ opacity: 0, y: 18 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.6, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
-      className="fixed bottom-5 right-5 z-40 flex items-center gap-1.5 sm:bottom-7 sm:right-7"
+      className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-[max(1.25rem,env(safe-area-inset-right))] z-40 flex items-center gap-1.5 sm:bottom-7 sm:right-7"
     >
       <div
         onMouseEnter={() => setExpanded(true)}
@@ -141,7 +141,7 @@ export function MusicPlayer({ visible }: MusicPlayerProps) {
           type="button"
           onClick={togglePlay}
           aria-label={isPlaying ? "Pause wedding music" : "Play wedding music"}
-          className="relative flex h-10 w-10 cursor-pointer items-center justify-center rounded-full bg-burgundy text-champagne-light transition hover:bg-burgundy-soft active:scale-95"
+          className="relative flex h-11 w-11 cursor-pointer items-center justify-center touch-manipulation rounded-full bg-burgundy text-champagne-light transition hover:bg-burgundy-soft active:scale-95 sm:h-10 sm:w-10"
         >
           {isPlaying && !prefersReducedMotion && (
             <motion.span
